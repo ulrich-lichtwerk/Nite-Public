@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nite, politique de confidentialité</title>
+  <meta name="description" content="Nite ne collecte aucune donnée personnelle : elle pilote vos lumières par votre Wi-Fi local ou en Bluetooth, sans compte, sans serveur et sans statistiques.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <nav>
+    <span class="brand">NITE</span>
+    <a href="index.html" hreflang="en" lang="en">English</a>
+  </nav>
+
+  <h1>Politique de confidentialité</h1>
+  <p class="date">En vigueur depuis le 29 octobre 2026</p>
+
+  <section class="lead">
+    <p><strong>Nite ne collecte aucune donnée personnelle et n'envoie rien au développeur.</strong>
+      L'application n'a ni compte, ni serveur, ni publicité, ni statistiques d'usage.</p>
+    <p>Nite pilote vos ampoules directement, par votre réseau Wi-Fi local ou par Bluetooth. Tout ce
+      qu'elle mémorise reste sur votre téléphone. Une donnée ne quitte l'appareil que si vous
+      l'envoyez vous-même : export d'une sauvegarde ou envoi d'un rapport de bug.</p>
+  </section>
+
+  <h2>Données enregistrées sur votre téléphone</h2>
+  <p>Nite mémorise uniquement ce qu'il lui faut pour piloter vos lumières. Ces données restent dans
+    l'espace privé de l'application.</p>
+  <table>
+    <thead><tr><th>Donnée</th><th>Exemple</th><th>Pourquoi</th></tr></thead>
+    <tbody>
+      <tr><td>Vos ampoules</td><td>nom, marque, adresse IP ou Bluetooth, réglages</td><td>les retrouver et les commander</td></tr>
+      <tr><td>Pièces, groupes, profils, icônes</td><td>« Salon », « Lecture »</td><td>organiser l'affichage</td></tr>
+      <tr><td>Réveils et extinctions graduelles</td><td>heure, durée, ampoules visées</td><td>les déclencher</td></tr>
+      <tr><td>Clés des passerelles</td><td>clé du Hue Bridge, jeton du DIRIGERA</td><td>parler à la passerelle sans réappairage</td></tr>
+      <tr><td>Identifiants des ampoules Tapo</td><td>identifiant et mot de passe créés par Nite pour l'ampoule</td><td>commander l'ampoule en local</td></tr>
+      <tr><td>Journal de la session</td><td>messages techniques</td><td>joint à un rapport de bug, si vous le choisissez</td></tr>
+    </tbody>
+  </table>
+  <p>Le mot de passe de votre Wi-Fi, saisi lors de l'installation d'une ampoule, est transmis
+    directement à l'ampoule. Nite ne le conserve pas.</p>
+  <p>La sauvegarde automatique d'Android dans le cloud est désactivée pour Nite.</p>
+
+  <h2>Communications réseau</h2>
+  <p>Nite ne parle qu'à vos appareils, sur votre réseau local ou en Bluetooth. Il n'existe aucun
+    serveur Nite et l'application ne passe par aucun cloud de fabricant.</p>
+  <ul>
+    <li><strong>Wi-Fi local :</strong> ampoules WiZ, Shelly, Govee, Yeelight et Tapo, Hue Bridge,
+      passerelle IKEA DIRIGERA.</li>
+    <li><strong>Bluetooth :</strong> ampoules Hue et Shelly à portée du téléphone.</li>
+    <li><strong>Installation d'une ampoule :</strong> le téléphone peut rejoindre brièvement le réseau
+      Wi-Fi émis par l'ampoule, pour lui transmettre votre Wi-Fi.</li>
+  </ul>
+  <p>La permission Internet d'Android ne sert qu'à ces échanges locaux.</p>
+
+  <h2>Permissions Android</h2>
+  <p>Chaque permission sert une fonction précise. Celles qui demandent votre accord ne sont
+    demandées qu'au moment où la fonction est utilisée.</p>
+  <table>
+    <thead><tr><th>Permission</th><th>Usage</th></tr></thead>
+    <tbody>
+      <tr><td>Appareils à proximité (Bluetooth)</td><td>trouver et commander les ampoules Bluetooth ; Nite ne s'en sert pas pour vous localiser</td></tr>
+      <tr><td>Localisation (Android 11 et antérieurs)</td><td>exigée par ces versions d'Android pour toute recherche Bluetooth ; aucune position n'est lue</td></tr>
+      <tr><td>Appareil photo</td><td>lire le QR code d'une ampoule ; l'image est analysée sur le téléphone et n'est pas enregistrée</td></tr>
+      <tr><td>Notifications</td><td>signaler un réveil ou une extinction en cours</td></tr>
+      <tr><td>Alarmes exactes, démarrage du téléphone</td><td>déclencher les réveils à l'heure, y compris après un redémarrage</td></tr>
+      <tr><td>Service au premier plan, maintien en éveil</td><td>faire monter l'aube ou baisser la lumière jusqu'au bout</td></tr>
+      <tr><td>Exemption d'optimisation de batterie</td><td>garder le Wi-Fi actif pendant un réveil ou une extinction piloté par le téléphone</td></tr>
+      <tr><td>État et changement du Wi-Fi</td><td>rejoindre le Wi-Fi d'une ampoule pendant son installation</td></tr>
+      <tr><td>Vibreur</td><td>retour tactile des interrupteurs</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Ce qui sort de l'appareil, à votre demande</h2>
+  <p><strong>Sauvegarde.</strong> L'export crée un fichier dans le dossier que vous choisissez (par
+    défaut Documents/Nite). Il contient votre configuration, y compris les clés des passerelles et
+    les identifiants Tapo, pour permettre une restauration complète. Conservez-le en lieu sûr.
+    L'import relit un tel fichier.</p>
+  <p><strong>Rapport de bug.</strong> Il s'ouvre dans votre application de messagerie, adressé au
+    développeur. Rien ne part tant que vous n'appuyez pas sur « Envoyer » dans cette application. Il
+    contient :</p>
+  <ul>
+    <li>votre description du problème ;</li>
+    <li>la version de Nite, la marque et le modèle du téléphone, la version d'Android et la
+      langue ;</li>
+    <li>si vous cochez l'option, le journal de la session : noms et adresses de vos ampoules,
+      messages techniques ;</li>
+    <li>si vous cochez l'option, votre configuration, sans les clés des passerelles ni les
+      identifiants Tapo.</li>
+  </ul>
+  <p>Le développeur reçoit alors aussi votre adresse e-mail, comme pour tout message. Il n'utilise
+    ces informations que pour corriger le problème et y répondre.</p>
+
+  <h2>Partage et tiers</h2>
+  <p>Nite ne vend, ne loue et ne partage aucune donnée. L'application ne contient ni publicité, ni
+    outil de statistiques, ni composant qui transmette des données à un tiers.</p>
+  <p>Le QR code d'une ampoule est décodé sur le téléphone par la bibliothèque libre
+    <a href="https://github.com/zxing-cpp/zxing-cpp">zxing-cpp</a>, sans connexion. L'image n'est
+    ni enregistrée ni transmise.</p>
+
+  <h2>Conservation et suppression</h2>
+  <p>Les données restent sur le téléphone tant que vous gardez Nite. Vous pouvez supprimer une
+    ampoule, une passerelle ou un réveil à tout moment dans l'application.</p>
+  <p>Désinstaller Nite efface toutes ses données du téléphone. Les fichiers de sauvegarde que vous
+    avez exportés restent là où vous les avez enregistrés ; supprimez-les vous-même si besoin.</p>
+  <p>Si la configuration enregistrée devient illisible, Nite en garde une copie dans Documents/Nite
+    pour que vous puissiez la récupérer. Cette copie survit aussi à la désinstallation.</p>
+  <p>Un rapport de bug reçu par e-mail est conservé le temps de traiter le problème. Sur simple
+    demande, le développeur le supprime.</p>
+
+  <h2>Enfants</h2>
+  <p>Nite ne s'adresse pas spécifiquement aux enfants et ne collecte aucune donnée, quel que soit
+    l'âge de l'utilisateur.</p>
+
+  <h2>Vos droits et contact</h2>
+  <p>Le développeur ne détient aucune donnée sur vous, sauf les rapports de bug que vous lui
+    envoyez. Pour ceux-ci, vous pouvez demander à tout moment l'accès, la correction ou la
+    suppression, conformément à la loi suisse sur la protection des données (LPD) et au RGPD
+    européen.</p>
+  <p>Responsable : Ulrich Lichtwerk, développeur de Nite<br>
+    Contact : <a href="mailto:ulrich.lichtwerk@gmail.com">ulrich.lichtwerk@gmail.com</a></p>
+
+  <h2>Modifications</h2>
+  <p>Toute modification de cette politique sera publiée à cette adresse, avec sa nouvelle date. Si
+    Nite venait à traiter de nouvelles données, la politique serait mise à jour avant la version de
+    l'application concernée.</p>
+
+  <footer>
+    Philips Hue, WiZ, Shelly, IKEA, DIRIGERA, Govee, Yeelight et Tapo sont des marques de leurs
+    propriétaires respectifs. Nite est une application indépendante, sans lien avec ces sociétés ni
+    approuvée par elles.
+  </footer>
+</main>
+</body>
+</html>

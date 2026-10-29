@@ -1,0 +1,95 @@
+/* Nite's palette: gold and terracotta on papyrus, or on night navy. No web fonts, no trackers. */
+:root {
+  --bg: #F1E6CC;
+  --surface: #F7EFDD;
+  --text: #2C1E12;
+  --muted: #5B4A32;
+  --line: #E4D4B0;
+  --accent: #9C4A26;
+  --gold: #B8842A;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #23272F;
+    --surface: #282B33;
+    --text: #EDE1C0;
+    --muted: #B5A98C;
+    --line: #383C45;
+    --accent: #C77B4E;
+    --gold: #E3B94B;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+main {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 2.5rem 1rem 4rem;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+}
+
+.brand { font-weight: 700; letter-spacing: 0.04em; color: var(--gold); }
+
+h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 0.25rem; }
+h2 { font-size: 1.2rem; margin: 2.25rem 0 0.5rem; color: var(--accent); }
+
+.date { color: var(--muted); margin: 0 0 1.5rem; }
+
+.lead {
+  background: var(--surface);
+  border-left: 4px solid var(--gold);
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+}
+
+a { color: var(--accent); }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+  font-size: 0.95rem;
+}
+
+th, td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.5rem 0.6rem;
+  border-bottom: 1px solid var(--line);
+}
+
+th { color: var(--muted); font-weight: 600; }
+
+/* Narrow screens: each row becomes a small block, no sideways scroll. */
+@media (max-width: 560px) {
+  table, thead, tbody, tr, th, td { display: block; }
+  thead { display: none; }
+  tr { padding: 0.5rem 0; border-bottom: 1px solid var(--line); }
+  td { border: 0; padding: 0.1rem 0; }
+  td:first-child { font-weight: 600; }
+}
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
