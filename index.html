@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nite Privacy Policy</title>
-  <meta name="description" content="Nite collects no personal data: it controls your lights over your local Wi-Fi or Bluetooth, with no account, no server and no analytics.">
+  <meta name="description" content="Nite collects no usage data: it controls your lights over your local Wi-Fi or Bluetooth, with no account, no server and no analytics.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,14 +15,17 @@
   </nav>
 
   <h1>Privacy Policy</h1>
-  <p class="date">Effective 29 October 2026</p>
+  <p class="date">Effective 29 October 2026, updated 26 November 2026</p>
 
   <section class="lead">
-    <p><strong>Nite collects no personal data and sends nothing to its developer.</strong> The app has
-      no account, no server, no ads and no usage analytics.</p>
+    <p><strong>Nite respects your privacy and collects no usage data.</strong> The app has no account,
+      no server, no ads and no usage analytics.</p>
     <p>Nite controls your lights directly, over your local Wi-Fi network or Bluetooth. Everything it
       remembers stays on your phone. Data only leaves the device when you send it yourself: by
       exporting a backup or sending a bug report.</p>
+    <p>The one exception: if you buy the unlimited version, Google Play passes the order details to
+      the developer (see "Buying the unlimited version"). Nite never has access to your payment
+      methods.</p>
   </section>
 
   <h2>Data stored on your phone</h2>
@@ -30,29 +33,57 @@
   <table>
     <thead><tr><th>Data</th><th>Example</th><th>Why</th></tr></thead>
     <tbody>
-      <tr><td>Your lights</td><td>name, brand, IP or Bluetooth address, settings</td><td>to find and control them</td></tr>
+      <tr><td>Your lights</td><td>name, brand, IP or Bluetooth address, settings, measured dimming curve</td><td>to find and control them</td></tr>
       <tr><td>Rooms, groups, profiles, icons</td><td>"Living room", "Reading"</td><td>to organise the screens</td></tr>
       <tr><td>Wake-ups and progressive switch-offs</td><td>time, duration, lights involved</td><td>to run them</td></tr>
       <tr><td>Gateway keys</td><td>Hue Bridge key, DIRIGERA token</td><td>to talk to the gateway without pairing again</td></tr>
-      <tr><td>Tapo light credentials</td><td>user name and password Nite creates for the light</td><td>to control the light locally</td></tr>
+      <tr><td>Light credentials</td><td>user name and password Nite creates for a Tapo light, a Meross light's key</td><td>to control the light locally</td></tr>
+      <tr><td>Keys of Nite's Matter network</td><td>keys and certificates Nite creates for its Matter lights</td><td>to control these lights locally, encrypted</td></tr>
+      <tr><td>Remembered Wi-Fi passwords</td><td>only if you tick "Remember" while setting up a light</td><td>not to type them again for the next light</td></tr>
+      <tr><td>Matter shares in progress</td><td>sharing code, until it expires (a few minutes)</td><td>to show it again if you reopen the share</td></tr>
+      <tr><td>Unlimited version</td><td>"bought" or not</td><td>to unlock lights beyond four, even offline</td></tr>
       <tr><td>Session log</td><td>technical messages</td><td>attached to a bug report, if you choose</td></tr>
     </tbody>
   </table>
-  <p>The Wi-Fi password you type when setting up a light is passed straight to the light. Nite does
-    not keep it.</p>
+  <p>The Wi-Fi password you type when setting up a light is passed straight to the light. Nite only
+    keeps it if you tick "Remember": it then stays on the phone and is never included in a
+    backup.</p>
+  <p>To measure a light's dimming curve, Nite reads the phone's light sensor during the measurement.
+    These readings are analysed on the phone and not saved; only the resulting curve is.</p>
   <p>Android's cloud backup is turned off for Nite.</p>
 
   <h2>Network communication</h2>
   <p>Nite only talks to your own devices, on your local network or over Bluetooth. There is no Nite
     server, and the app goes through no manufacturer's cloud.</p>
   <ul>
-    <li><strong>Local Wi-Fi:</strong> WiZ, Shelly, Govee, Yeelight and Tapo lights, Hue Bridge, IKEA
-      DIRIGERA gateway.</li>
-    <li><strong>Bluetooth:</strong> Hue and Shelly lights within range of the phone.</li>
+    <li><strong>Local Wi-Fi:</strong> WiZ, Shelly, Govee, Yeelight, Tapo, LIFX and Meross lights, Wi-Fi
+      Matter lights, Hue Bridge, IKEA DIRIGERA gateway.</li>
+    <li><strong>Bluetooth:</strong> Hue and Shelly lights within range of the phone, and Matter lights
+      while they are set up.</li>
     <li><strong>Setting up a light:</strong> the phone may briefly join the Wi-Fi network the light
       broadcasts, to give it your Wi-Fi details.</li>
+    <li><strong>Google Play:</strong> to buy and check the unlimited version, Nite talks to the phone's
+      Play Store app (see below).</li>
   </ul>
-  <p>Android's Internet permission is used for these local exchanges only.</p>
+  <p>Android's Internet permission is used for the local exchanges with your devices only.</p>
+
+  <h2>Buying the unlimited version</h2>
+  <p>Nite is free for up to four lights. The unlimited version is a one-time purchase through Google
+    Play.</p>
+  <ul>
+    <li><strong>Payment:</strong> it is handled entirely by Google Play, under
+      <a href="https://policies.google.com/privacy?hl=en">Google's Privacy Policy</a>. Nite never has
+      access to your payment methods.</li>
+    <li><strong>What the developer receives:</strong> Google Play passes on the order details (number,
+      date, product, price and country). The developer uses them only to manage the purchase (a
+      refund, for instance). They are neither sold nor shared.</li>
+    <li><strong>Checking:</strong> when Nite opens, Google Play's billing library asks the phone's Play
+      Store app whether the unlimited version is bought and at what price it is offered. It sends no
+      usage statistics: Nite uses it without its telemetry module.</li>
+    <li><strong>On the phone:</strong> Nite keeps only an "unlimited version bought" flag, which is not
+      included in backups. A purchase comes back on a new phone through your Google account.</li>
+  </ul>
+  <p>A promo code is redeemed in the Play Store's redeem screen, which Nite opens for you.</p>
 
   <h2>Android permissions</h2>
   <p>Each permission serves one feature. Those that need your consent are only asked for when the
@@ -60,22 +91,24 @@
   <table>
     <thead><tr><th>Permission</th><th>Use</th></tr></thead>
     <tbody>
-      <tr><td>Nearby devices (Bluetooth)</td><td>find and control Bluetooth lights; Nite does not use it to locate you</td></tr>
+      <tr><td>Nearby devices (Bluetooth)</td><td>find and control Bluetooth lights, set up a Matter light; Nite does not use it to locate you</td></tr>
       <tr><td>Location (Android 11 and earlier)</td><td>required by these Android versions for any Bluetooth search; no position is read</td></tr>
       <tr><td>Camera</td><td>read a light's QR code; the image is analysed on the phone and not saved</td></tr>
       <tr><td>Notifications</td><td>show a wake-up or a switch-off in progress</td></tr>
       <tr><td>Exact alarms, phone start-up</td><td>run wake-ups on time, including after a restart</td></tr>
       <tr><td>Foreground service, keep awake</td><td>carry a dawn or a dimming through to the end</td></tr>
       <tr><td>Battery optimisation exemption</td><td>keep Wi-Fi active during a phone-run wake-up or switch-off</td></tr>
-      <tr><td>Wi-Fi state and changes</td><td>join a light's Wi-Fi network while setting it up</td></tr>
-      <tr><td>Vibration</td><td>haptic feedback on switches</td></tr>
+      <tr><td>Wi-Fi and network state and changes</td><td>join a light's Wi-Fi network while setting it up</td></tr>
+      <tr><td>Vibration</td><td>haptic feedback on switches, end of a measurement</td></tr>
+      <tr><td>In-app purchases (Google Play)</td><td>buy the unlimited version and check its purchase</td></tr>
     </tbody>
   </table>
 
   <h2>What leaves the device, at your request</h2>
   <p><strong>Backup.</strong> Export writes a file to the folder you choose (Documents/Nite by
-    default). It holds your configuration, including gateway keys and Tapo credentials, so that it
-    can be fully restored. Keep it somewhere safe. Import reads such a file back.</p>
+    default). It holds your configuration, including gateway keys and light credentials, and, if you
+    tick the option, your Matter lights and keys, so that it can be fully restored. It never holds
+    your Wi-Fi passwords. Keep it somewhere safe. Import reads such a file back.</p>
   <p><strong>Bug report.</strong> It opens in your e-mail app, addressed to the developer. Nothing is
     sent until you tap "Send" in that app. It contains:</p>
   <ul>
@@ -83,35 +116,41 @@
     <li>Nite's version, the phone's brand and model, the Android version and the language;</li>
     <li>if you tick the option, the session log: names and addresses of your lights, technical
       messages;</li>
-    <li>if you tick the option, your configuration, without gateway keys or Tapo credentials.</li>
+    <li>if you tick the option, your configuration, without any key or credential.</li>
   </ul>
   <p>The developer then also receives your e-mail address, as with any message, and uses this
     information only to fix the problem and reply to you.</p>
+  <p><strong>Matter sharing.</strong> A Matter light's sharing code or QR code is shown on your
+    screen, for another app of your choice. Nite sends it nowhere.</p>
 
   <h2>Sharing and third parties</h2>
-  <p>Nite does not sell, rent or share any data. The app contains no ads, no analytics tools and no
-    component that sends data to a third party.</p>
-  <p>A light's QR code is decoded on the phone by the open-source library
-    <a href="https://github.com/zxing-cpp/zxing-cpp">zxing-cpp</a>, offline. The image is neither
-    saved nor sent.</p>
+  <p>Nite does not sell, rent or share any data. The app contains no ads and no analytics tools. The
+    only third-party component that communicates is Google Play's billing library, described above,
+    and only with the phone's Play Store app.</p>
+  <p>QR codes are read and drawn on the phone, offline, by the open-source libraries
+    <a href="https://github.com/zxing-cpp/zxing-cpp">zxing-cpp</a> and
+    <a href="https://github.com/zxing/zxing">ZXing</a>. The images are neither saved nor sent.</p>
 
   <h2>Retention and deletion</h2>
   <p>Data stays on the phone as long as you keep Nite. You can delete a light, a gateway or a wake-up
-    at any time in the app.</p>
+    at any time in the app, and forget a remembered Wi-Fi password by unticking "Remember" when
+    connecting to that network.</p>
   <p>Uninstalling Nite erases all its data from the phone. Backup files you exported stay where you
     saved them; delete them yourself if needed.</p>
   <p>If the saved configuration becomes unreadable, Nite keeps a copy in Documents/Nite so that you
     can recover it. This copy also survives uninstalling.</p>
   <p>A bug report received by e-mail is kept while the problem is handled. The developer deletes it
-    on request.</p>
+    on request. Order details are kept by Google Play, under its own rules.</p>
 
   <h2>Children</h2>
-  <p>Nite is not aimed at children in particular and collects no data, whatever the user's age.</p>
+  <p>Nite is not aimed at children in particular and collects no data about the user, whatever their
+    age.</p>
 
   <h2>Your rights and contact</h2>
-  <p>The developer holds no data about you, except the bug reports you send. For those, you may ask
-    at any time for access, correction or deletion, under the Swiss Federal Act on Data Protection
-    (FADP) and the EU General Data Protection Regulation (GDPR).</p>
+  <p>The developer holds about you only the bug reports you send and, if you buy the unlimited
+    version, your order details. For these, you may ask at any time for access, correction or
+    deletion, under the Swiss Federal Act on Data Protection (FADP) and the EU General Data
+    Protection Regulation (GDPR).</p>
   <p>Controller: Ulrich Lichtwerk, developer of Nite<br>
     Contact: <a href="mailto:ulrich.lichtwerk@gmail.com">ulrich.lichtwerk@gmail.com</a></p>
 
@@ -120,9 +159,10 @@
     ever handle new data, this policy would be updated before the version of the app concerned.</p>
 
   <footer>
-    Philips Hue, WiZ, Shelly, IKEA, DIRIGERA, Govee, Yeelight and Tapo are trademarks of their
-    respective owners. Nite is an independent app, not affiliated with or endorsed by these
-    companies.
+    Philips Hue, WiZ, Shelly, IKEA, DIRIGERA, Govee, Yeelight, Tapo, Kasa, Meross, LIFX, Nanoleaf,
+    Amazon Basics and Linkind are trademarks of their respective owners. Matter is a trademark of the
+    Connectivity Standards Alliance. Google Play is a trademark of Google LLC. Nite is an independent
+    app, not affiliated with or endorsed by these companies.
   </footer>
 </main>
 </body>
