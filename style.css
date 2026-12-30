@@ -1,24 +1,13 @@
-/* Nite's palette: gold and terracotta on papyrus, or on night navy. No web fonts, no trackers. */
+/* Nite's night palette, one theme: gold and terracotta on navy. No web fonts, no trackers. */
 :root {
-  --bg: #F1E6CC;
-  --surface: #F7EFDD;
-  --text: #2C1E12;
-  --muted: #5B4A32;
-  --line: #E4D4B0;
-  --accent: #9C4A26;
-  --gold: #B8842A;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #23272F;
-    --surface: #282B33;
-    --text: #EDE1C0;
-    --muted: #B5A98C;
-    --line: #383C45;
-    --accent: #C77B4E;
-    --gold: #E3B94B;
-  }
+  color-scheme: dark;
+  --bg: #23272F;
+  --surface: #282B33;
+  --text: #EDE1C0;
+  --muted: #B5A98C;
+  --line: #383C45;
+  --accent: #C77B4E;
+  --gold: #E3B94B;
 }
 
 * { box-sizing: border-box; }
